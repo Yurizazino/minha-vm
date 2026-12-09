@@ -43,3 +43,10 @@ pwd
 ## Para parar e economizar horas
 
 No GitHub, vá em https://github.com/codespaces, ache o seu codespace e toque em **Stop**. Ou feche e espere os 30 minutos — ele para sozinho.
+
+
+## ARTEX (pentest com IA)
+
+O repositório agora tem um guia em `artex/ARTEX.md` e um script `artex/instalar-artex.sh`. Para usar, abra o Codespace e rode `bash artex/instalar-artex.sh`.
+
+**Aviso:** use somente contra sistemas próprios ou com autorização por escrito.
