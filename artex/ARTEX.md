@@ -12,7 +12,7 @@ O ARTEX executa **ataques de verdade**. Use **somente contra sistemas seus ou co
 
 1. Este Codespace aberto (Linux na nuvem, grátis, sem cartão).
 2. **Docker funcionando** — já vem configurado no `.devcontainer` deste repositório. Se o script reclamar que não achou o Docker, recrie o Codespace.
-3. **Uma chave de API de IA (Anthropic ou OpenAI)** — é paga, por uso. Sem ela, a parte de exploração por IA não funciona. Não coloque a chave em nenhum arquivo do GitHub: ela vai só na página de configuração do painel do ARTEX.
+3. **Uma chave de API de IA** — dá pra usar **de graça**, sem cartão (veja o passo 5 abaixo). Sem uma chave configurada, a parte de exploração por IA não funciona. Não coloque a chave em nenhum arquivo do GitHub: ela vai só na página de configuração do painel do ARTEX.
 4. Paciência: a primeira instalação baixa uma imagem de uns 8,5 GB e pode levar de 30 a 60 minutos.
 
 ## Limites do plano grátis (importante)
@@ -52,9 +52,17 @@ Quando terminar, o ARTEX fica no endereço da porta **8787**. O Codespaces mostr
 
 Na primeira vez, o painel pede para criar a **senha de admin**. Anote essa senha.
 
-### 5. Colocar a chave da IA
+### 5. Colocar a chave da IA (de graça)
 
-No painel, vá na página de **configuração do LLM** e cole sua chave da Anthropic ou da OpenAI. Sem essa chave, o ARTEX não consegue planejar os testes.
+O ARTEX aceita qualquer endpoint compatível com a API da OpenAI, então dá pra usar uma chave **grátis** no lugar da paga. A forma mais leve pro Codespaces é a **Groq**:
+
+1. No navegador, crie uma conta em console.groq.com/keys — só com e-mail, **sem cartão** — e copie a chave grátis.
+2. No painel do ARTEX, vá na página de **configuração do LLM** e configure o endpoint da Groq com essa chave.
+3. O plano grátis tem limite (cerca de 30 requisições por minuto), mas dá pra aprender e testar de boa.
+
+Alternativas no mesmo esquema: **Google AI Studio** (plano grátis do Gemini) e os **modelos grátis do OpenRouter**.
+
+Outra opção 100% grátis e sem chave é o **Ollama** (o modelo de IA roda dentro da própria máquina, apontando para `http://ollama:11434/v1`). Mas ele é pesado: um modelo de 7 bilhões de parâmetros pede uns 6 a 8 GB de memória, e o Codespaces grátis só tem 2 processadores — vai ficar muito lento. Só vale a pena numa máquina mais forte.
 
 ### 6. Criar seu primeiro teste
 
